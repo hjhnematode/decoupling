@@ -1,7 +1,6 @@
 # decoupling
 
 ##Decoupling of top-down and bottom-up controls in rhizosphere micro-food webs under urban PAH contamination
-##Jihuai Hu, Yitong Li, Yuanyi Zhu, Xiaocui Liang, Tao Liu, Wende Yan
 
 - This project contains the source code from the manuscript."Decoupling of top-down and bottom-up controls in rhizosphere micro-food webs under urban PAH contamination"
 
